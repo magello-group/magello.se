@@ -1,0 +1,16 @@
+{#- Infoblock (§27): rutor efter varandra i full bredd, aldrig en sidokolumn. Valfri faktarad per ruta. #}
+{%- import "block/_makron.njk" as m %}
+{{ m.start(b) }}
+{%- for r in b.rutor %}
+<div class="mg-infoblock">
+  {%- if r.etikett %}<p class="mg-infoblock__label">{{ r.etikett }}</p>{% endif %}
+  {%- if r.rubrik %}<h3>{{ r.rubrik }}</h3>{% endif %}
+  {%- if r.fakta %}
+  <div class="mg-sidebar__facts-row">
+    {%- for f in r.fakta %}<div class="mg-sidebar__fact"><span class="mg-sidebar__num">{{ f.varde }}</span><span class="mg-sidebar__desc">{{ f.text }}</span></div>{% endfor %}
+  </div>
+  {%- endif %}
+  {%- if r.text %}{{ r.text | md | safe }}{% endif %}
+</div>
+{%- endfor %}
+{{ m.slut() }}

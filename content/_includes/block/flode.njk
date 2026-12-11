@@ -1,0 +1,8 @@
+{#- De senaste posterna i ett flöde (nyheter, event, insikter), senaste först #}
+{%- import "block/_makron.njk" as m %}
+{{ m.start(b) }}
+<div class="mk-news">
+  {%- for item in collections[b.flode] | head(b.antal or 3) %}{% include "partials/kort.njk" %}{% endfor %}
+</div>
+{%- if b.lank %}<p class="mk-more-row"><a class="mg-btn mg-btn--secondary" href="{{ b.lank }}">{{ b.lanktext or "Visa alla" }}</a></p>{% endif %}
+{{ m.slut() }}

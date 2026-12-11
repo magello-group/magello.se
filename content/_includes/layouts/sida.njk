@@ -1,0 +1,13 @@
+---
+layout: layouts/base.njk
+typProfil: mg-type-editorial
+---
+{#- Textsida med sidtitel (§25). Markdown-texten först, sedan sidans block. #}
+{% include "partials/sidtitel.njk" %}
+{%- set text = content | utanH1 | trim %}
+{%- if text %}
+<section class="mg-section mg-article-layout"><div class="mg-wrap">
+  <div class="mg-prose prose {{ proseClass }}">{{ text | safe }}</div>
+</div></section>
+{%- endif %}
+{% include "partials/block.njk" %}

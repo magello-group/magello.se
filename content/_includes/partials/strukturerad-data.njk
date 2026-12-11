@@ -1,0 +1,22 @@
+{#- Strukturerad data (schema.org) som sökmotorer och AI-tjänster läser. Startsidan beskriver
+    organisationen och webbplatsen, nyheter och case beskrivs som artiklar. #}
+{%- set o = site.organisation %}
+{%- set organisation = {
+  "@type": "Organization", "@id": siteUrl + "/#organisation", "name": site.name, "url": siteUrl + "/",
+  "logo": siteUrl + "/assets/logos/magello-magenta.svg", "description": site.description,
+  "foundingDate": o.grundad, "email": o.epost, "telephone": o.telefon,
+  "address": { "@type": "PostalAddress", "streetAddress": o.gatuadress, "postalCode": o.postnummer,
+               "addressLocality": o.ort, "addressCountry": o.land },
+  "sameAs": o.profiler } %}
+{%- if page.url == "/" %}
+<script type="application/ld+json">{{ { "@context": "https://schema.org", "@graph": [organisation, {
+  "@type": "WebSite", "@id": siteUrl + "/#webbplats", "name": site.name, "url": siteUrl + "/",
+  "inLanguage": "sv-SE", "publisher": { "@id": siteUrl + "/#organisation" } }] } | jsonld | safe }}</script>
+{%- elif type in ["nyhet", "event", "case"] %}
+<script type="application/ld+json">{{ {
+  "@context": "https://schema.org", "@type": "NewsArticle" if type == "nyhet" else "Article",
+  "headline": title, "description": desc, "url": siteUrl + page.url, "inLanguage": "sv-SE",
+  "datePublished": page.date | isoDatum, "image": og or undefined,
+  "author": { "@type": "Organization", "name": site.name, "url": siteUrl + "/" },
+  "publisher": organisation } | jsonld | safe }}</script>
+{%- endif %}

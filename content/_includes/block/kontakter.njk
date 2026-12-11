@@ -1,0 +1,19 @@
+{#- Kontaktkort (§30): rund gråskalebild, namn, titel, e-post och telefon #}
+{%- import "block/_makron.njk" as m %}
+{{ m.start(b) }}
+<div class="mk-contact-grid">
+  {%- for p in b.personer %}
+  <div class="mg-contact-card">
+    {%- if p.bild %}<img class="mg-contact-card__photo" src="{{ p.bild | bild }}" alt="{{ p.namn }}" sizes="120px">{% endif %}
+    <div>
+      <p class="mg-contact-card__name">{{ p.namn }}</p>
+      {%- if p.titel %}<p class="mg-contact-card__title">{{ p.titel }}</p>{% endif %}
+      <div class="mg-contact-card__links">
+        {%- if p.epost %}<a href="mailto:{{ p.epost }}">{{ p.epost }}</a>{% endif %}
+        {%- if p.tel %}<a href="tel:{{ p.tel | replace(' ', '') }}">{{ p.tel }}</a>{% endif %}
+      </div>
+    </div>
+  </div>
+  {%- endfor %}
+</div>
+{{ m.slut() }}

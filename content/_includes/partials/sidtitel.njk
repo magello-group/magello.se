@@ -1,0 +1,9 @@
+{#- Sidtitel (DocTitle), §25: om oss, artiklar, case och textsidor #}
+<div class="mg-page-title"><div class="mg-page-title__inner mg-wrap">
+  {% include "partials/brodsmula.njk" %}
+  {%- if kicker or (category and type in ["nyhet", "event", "case"]) %}<p class="mg-kicker">{{ kicker or category }}</p>{% endif %}
+  {%- if logo %}<img class="mk-page-logo" src="{{ logo | bild }}" alt="{{ category or title }}" sizes="240px" eleventy:widths="240,480">{% endif %}
+  <h1 class="mg-doc-title">{{ title }}</h1>
+  {%- if underrubrik %}<p class="mg-doc-sub">{{ underrubrik }}</p>{% endif %}
+  {%- if sedan %}<span class="mg-page-title__since">{{ sedan }}</span>{% endif %}
+</div></div>

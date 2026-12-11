@@ -1,0 +1,26 @@
+# Dependabot föreslår uppdateringar som pull requests en gång i veckan:
+# byggverktygen (npm) och GitHub-åtgärderna i arbetsflödena (som är låsta till exakta commits).
+# Uppdateringarna samlas i en pull request per sort, så att det inte blir många små.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    groups:
+      byggverktyg:
+        patterns: ["*"]
+    commit-message:
+      prefix: "npm"
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    groups:
+      github-actions:
+        patterns: ["*"]
+    commit-message:
+      prefix: "actions"

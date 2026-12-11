@@ -1,0 +1,26 @@
+---
+layout: layouts/base.njk
+typProfil: mg-type-editorial
+---
+{#- Nyheter och event (§24): sidtitel, ingress, faktaruta efter ingressen, löptext #}
+{% include "partials/sidtitel.njk" %}
+{%- set fakta %}
+<aside class="mg-article-sidebar"><div class="mg-sidebar__block">
+  <p class="mg-sidebar__label">{{ "Event" if type == "event" else "Publicerad" }}</p>
+  <p><time datetime="{{ page.date | isoDatum }}">{{ page.date | svDatum }}</time>{% if category %} · {{ category }}{% endif %}</p>
+</div></aside>
+{%- endset %}
+<section class="mg-section mg-article-layout"><div class="mg-wrap">
+  <div class="mg-prose prose {{ proseClass }}">{{ content | utanH1 | efterForstaStycket(fakta) | safe }}</div>
+</div></section>
+{% include "partials/block.njk" %}
+{%- set flode = collections.event if type == "event" else collections.nyheter %}
+{%- set fler = flode | utom(page.url) %}
+{%- if fler.length %}
+<section class="mg-section--rose" aria-labelledby="more"><div class="mg-wrap">
+  <div class="mg-section-head"><p class="mg-label">Insikter</p><h2 id="more">{{ "Fler event" if type == "event" else "Fler artiklar" }}</h2></div>
+  <div class="mk-news">
+    {%- for item in fler | head(3) %}{% include "partials/kort.njk" %}{% endfor %}
+  </div>
+</div></section>
+{%- endif %}

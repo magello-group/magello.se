@@ -1,6 +1,46 @@
-MIT License
+Licens för magello.se
+=====================
 
-Copyright (c) 2024 Magello
+Repot innehåller två sorters material med olika villkor.
+
+1. Koden: MIT-licens (nedan)
+----------------------------
+
+MIT-licensen gäller koden som bygger webbplatsen:
+
+- eleventy.config.js, package.json och package-lock.json
+- tools/
+- .github/
+- content/_includes/ (mallar och komponentblock)
+- content/meta/ och content/feeds/
+- content/assets/js/animering.js
+- content/assets/css/tillagg.css
+
+2. Innehållet: alla rättigheter förbehålls Magello
+---------------------------------------------------
+
+Allt övrigt innehåll tillhör Magello och får inte kopieras, återanvändas eller
+publiceras utan skriftligt tillstånd. Det gäller bland annat
+
+- texterna i content/ (markdown-filer och content/_data/)
+- bilder, foton på medarbetare, dokument och pdf-filer i content/bilder/
+- Magellos namn, logotyper, ikoner och grafik i content/assets/
+- Magellos designsystem: content/assets/css/magello.css, komponenter.css och
+  content/assets/magello.js
+- presentationerna i content/presentationer/
+- den byggda webbplatsen i docs/, som består av innehållet ovan
+
+Typsnitten Roboto och Roboto Condensed (content/assets/fonts/ och
+content/assets/css/typsnitt.css) kommer från Google Fonts och har sin egen
+licens, SIL Open Font License 1.1.
+
+Kontakt: info@magello.se
+
+
+MIT License
+-----------
+
+Copyright (c) 2024–2026 Magello
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

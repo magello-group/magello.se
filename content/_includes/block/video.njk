@@ -1,0 +1,5 @@
+{#- YouTube-video (laddas först vid visning, via youtube-nocookie) #}
+{%- import "block/_makron.njk" as m %}
+{{ m.start(b) }}
+<div class="mk-video"><iframe src="https://www.youtube-nocookie.com/embed/{{ b.youtube }}" title="{{ b.titel or 'Video' }}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen"></iframe></div>
+{{ m.slut() }}

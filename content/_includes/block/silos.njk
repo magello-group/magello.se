@@ -1,0 +1,11 @@
+{#- Kunskap i silor: rutor sida vid sida som visar var informationen finns i dag.
+    silos: [{rubrik, text}], text (markdown efter rutorna) #}
+{%- import "block/_makron.njk" as m %}
+{{ m.start(b) }}
+<div class="mk-silos">
+  {%- for s in b.silos %}
+  <div class="mk-silo"><b>{{ s.rubrik }}</b>{% if s.text %}<span>{{ s.text }}</span>{% endif %}</div>
+  {%- endfor %}
+</div>
+{%- if b.text %}<div class="mg-prose mk-after-steps">{{ b.text | md | safe }}</div>{% endif %}
+{{ m.slut() }}

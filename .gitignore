@@ -396,3 +396,13 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+
+# Magello.se (Eleventy). docs/ är den färdiga sajten och ska ligga i git.
+.dev/
+_test/
+_site/
+.cache/
+.DS_Store
+
+# Lokala inställningar för Claude-appen
+.claude/

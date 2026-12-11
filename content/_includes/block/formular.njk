@@ -1,0 +1,5 @@
+{#- Externt formulär (t.ex. Upsales) inbäddat med iframe. Fungerar på statisk värd. #}
+{%- import "block/_makron.njk" as m %}
+{{ m.start(b) }}
+<iframe class="mk-embed" src="{{ b.url }}" title="{{ b.titel or 'Formulär' }}" loading="lazy" height="{{ b.hojd or 560 }}"></iframe>
+{{ m.slut() }}

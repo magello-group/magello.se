@@ -1,0 +1,20 @@
+{#- En fråga, flera källor, ett svar. Källorna lyser upp en i taget när sidan har "animera: true".
+    fraga, mellan (text mellan frågan och källorna), kallor: [text eller {text, farg}],
+    svar: {rubrik, delar: [...]}, text (markdown efter diagrammet) #}
+{%- import "block/_makron.njk" as m %}
+{%- set farger = ["blue", "orange", "yellow", "green"] %}
+{{ m.start(b) }}
+<div class="mk-ask">
+  <div class="mk-ask__q"><b>{{ b.fragaEtikett or "Fråga" }}</b><p>{{ b.fraga }}</p></div>
+  {%- if b.mellan %}<p class="mk-ask__label">{{ b.mellan }}</p>{% endif %}
+  <ul class="mk-ask__src">
+    {%- for k in b.kallor %}
+    <li class="mk-c-{{ k.farg or farger[loop.index0 % 4] }}">{{ k.text or k }}</li>
+    {%- endfor %}
+  </ul>
+  {%- if b.svar %}
+  <div class="mk-ask__out"><b>{{ b.svar.rubrik }}</b>{% for d in b.svar.delar %}<span>{{ d }}</span>{% endfor %}</div>
+  {%- endif %}
+</div>
+{%- if b.text %}<div class="mg-prose mk-after-steps">{{ b.text | md | safe }}</div>{% endif %}
+{{ m.slut() }}

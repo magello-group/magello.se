@@ -1,0 +1,14 @@
+{#- Lager som byggs nerifrån och upp: första lagret i listan hamnar längst ner.
+    lager: [{rubrik, text, delar: [...]}], text (markdown efter lagren) #}
+{%- import "block/_makron.njk" as m %}
+{{ m.start(b) }}
+<div class="mk-layers">
+  {%- for l in b.lager %}
+  <div class="mk-layer mk-layer--{{ loop.index if loop.index <= 3 else 3 }}">
+    <h3>{{ l.rubrik }}{% if l.text %}<small>{{ l.text }}</small>{% endif %}</h3>
+    {%- if l.delar %}<div class="mk-layer__tiles">{% for d in l.delar %}<span>{{ d }}</span>{% endfor %}</div>{% endif %}
+  </div>
+  {%- endfor %}
+</div>
+{%- if b.text %}<div class="mg-prose mk-after-steps">{{ b.text | md | safe }}</div>{% endif %}
+{{ m.slut() }}

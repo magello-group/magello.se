@@ -1,0 +1,16 @@
+{#- Tidslinje (§28). Sista händelsen markeras. #}
+<section class="mg-timeline-section"{% if b.id %} id="{{ b.id }}"{% endif %}><div class="mg-wrap">
+  <div class="mg-timeline-head">
+    {%- if b.label %}<p class="mg-label">{{ b.label }}</p>{% endif %}
+    {%- if b.rubrik %}<h2>{{ b.rubrik }}</h2>{% endif %}
+    {%- if b.intro %}{{ b.intro | md | safe }}{% endif %}
+  </div>
+  <div class="mg-timeline" role="list">
+    {%- for h in b.handelser %}
+    <div class="mg-timeline-item{% if loop.last %} mg-timeline-item--highlight{% endif %}" role="listitem">
+      <span class="mg-timeline-item__year">{{ h.ar }}</span>
+      <p class="mg-timeline-item__text">{{ h.text | mdInline | safe }}</p>
+    </div>
+    {%- endfor %}
+  </div>
+</div></section>

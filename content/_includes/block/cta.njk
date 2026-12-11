@@ -1,0 +1,6 @@
+{#- Uppmaning (§30): rubrik, text och en primärknapp #}
+<section class="mg-cta"{% if b.id %} id="{{ b.id }}"{% endif %}><div class="mg-cta__inner">
+  <h2 class="mg-cta__heading">{{ b.rubrik }}</h2>
+  {%- if b.text %}<p class="mg-cta__text">{{ b.text }}</p>{% endif %}
+  <a class="mg-btn mg-btn--primary" href="{{ b.knapp.lank }}">{{ b.knapp.text }}</a>
+</div></section>

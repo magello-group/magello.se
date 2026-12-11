@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sv">
+  <title>Magello – event</title>
+  <link href="https://www.magello.se/insikter/event/feed.xml" rel="self"/>
+  <link href="https://www.magello.se/insikter/event/"/>
+  <updated>2026-12-03T00:00:00Z</updated>
+  <id>https://www.magello.se/insikter/event/</id>
+  <entry>
+    <title>sthlm.js #86 hos Magello: kodgranskning och AI i praktiken</title>
+    <link href="https://www.magello.se/insikter/event/sthlm-js-86/"/>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <id>https://www.magello.se/insikter/event/sthlm-js-86/</id>
+    <content type="html">&lt;h1&gt;sthlm.js #86 hos Magello: kodgranskning och AI i praktiken&lt;/h1&gt;
+&lt;p&gt;Kvällens tema ligger mitt i det som många utvecklingsteam brottas med just nu. Vinicius Dallacqua inleder med “We have to talk about code reviews”. AI-agenter skriver i dag kod snabbare än vi hinner granska den, och då blir den mänskliga granskningen flaskhalsen. Hur bör processen förändras, och hur hanterar vi riskerna med fler buggar, säkerhetshål och teknisk skuld?&lt;/p&gt;
+&lt;p&gt;Efter en kort paus tar Aleksei Khorev över med “AI adaptation in a corporation: how do you get people onboard?”, en talk om hur man får med sig hela organisationen när AI ska bli en del av vardagen.&lt;/p&gt;
+&lt;h2&gt;Program&lt;/h2&gt;
+&lt;p&gt;17:30 Dörrarna öppnar, mat och dryck&lt;br /&gt;
+18:00 Intro från sthlm.js och Magello&lt;br /&gt;
+18:10 Vinicius Dallacqua: We have to talk about code reviews&lt;br /&gt;
+19:05 Aleksei Khorev: AI adaptation in a corporation&lt;br /&gt;
+19:45 Mingel&lt;br /&gt;
+21:00 Kvällen avslutas&lt;/p&gt;
+&lt;p&gt;Kvällen är gratis och passar alla som jobbar med eller är nyfikna på JavaScript, utveckling och AI.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.meetup.com/sthlm-js/events/317565192/&quot;&gt;Anmäl dig via Meetup&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Välkommen!&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Meetup - Grafana &amp; Friends hos Magello!</title>
+    <link href="https://www.magello.se/insikter/event/event/"/>
+    <updated>2026-09-15T00:00:00Z</updated>
+    <id>https://www.magello.se/insikter/event/event/</id>
+    <content type="html">&lt;h1&gt;Meetup - Grafana &amp;amp; Friends hos Magello!&lt;/h1&gt;
+&lt;h2&gt;Hoppas vi ses den 15 september!&lt;/h2&gt;
+&lt;p&gt;🚀 Dags igen för en meetup tillsammans med Grafana hos Magello!&lt;br /&gt;
+Ta en 🍺 &amp;amp; 🌯 med alla fantastiska vänner i Stockholm-communityt.&lt;/p&gt;
+&lt;p&gt;👉 &lt;a href=&quot;https://www.meetup.com/grafana-friends-stockholm/events/316301304/&quot;&gt;Anmäl dig här&lt;/a&gt;!&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Meetup sthlm.js</title>
+    <link href="https://www.magello.se/insikter/event/meetup-sthlmjs/"/>
+    <updated>2026-03-08T00:00:00Z</updated>
+    <id>https://www.magello.se/insikter/event/meetup-sthlmjs/</id>
+    <content type="html">&lt;h1&gt;Meetup sthlm.js&lt;/h1&gt;
+&lt;h2&gt;Sthlm.js gästar Magello på Södermalm&lt;/h2&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Image from Sthlm.js&lt;/p&gt;
+&lt;p&gt;Det är dags för ytterligare en meetup hos oss på Magello. Denna gång tillsammans med våra vänner på &lt;a href=&quot;https://www.meetup.com/sthlm-js/events/313700076/?eventOrigin=group_upcoming_events&quot;&gt;Sthlm.js&lt;/a&gt;! Vi ser fram emot en kväll med bra samtal, god mat, nya möten och riktigt vassa talare.&lt;/p&gt;
+&lt;p&gt;På Magello gillar vi att dela med oss av kunskap och skapa mötesplatser för communityt. För oss är det ett sätt att bidra till ett starkt och hållbart IT-Stockholm där vi lär av varandra och utvecklas tillsammans.&lt;/p&gt;
+&lt;p&gt;Eventet hålls på Magellos kontor på &lt;a href=&quot;https://maps.app.goo.gl/e3WjVgLpTTNuMuPG6&quot;&gt;Västgötagatan 21, 118 27 Stockholm&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Anmäl dig här:&lt;/strong&gt; 👉 &lt;a href=&quot;https://www.meetup.com/sthlm-js/events/313700076/&quot;&gt;Sthlm.js @ Magello&lt;/a&gt;&lt;/p&gt;
+&lt;h3&gt;📅 &lt;strong&gt;Schema 18 mars 2026:&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;🚀 &lt;strong&gt;17:30 – Dörrarna öppnar – mat och dryck!&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;❤️ &lt;strong&gt;18:00 – Intro från Sthlm.js och Magello&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;✨ &lt;strong&gt;18:10 – Vinicius Dallacqua – When agents and browsers are one&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Vi ser just nu en stor förändring i hur webben används: vilka ytor som faktiskt browsas, hur mycket som görs av människor jämfört med agenter – och hur gränssnitt överhuvudtaget byggs.&lt;/p&gt;
+&lt;p&gt;I den här talken utforskar vi hur kommande förändringar i plattformen kan påverka framtidens sätt att browsa och bygga för webben.&lt;/p&gt;
+&lt;p&gt;Vi tittar närmare på vad som krävs för att bygga en browsing-agent, vilka nya tekniker som är på väg fram (som web-mcp) och hur man kan tänka kring gränssnitt när webben blir allt mer agentbaserad.&lt;/p&gt;
+&lt;p&gt;🤝 &lt;strong&gt;18:50 – Paus (15 min)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;🧑‍🎨 &lt;strong&gt;19:05 – Albin Groen – Talk title coming soon!&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Albin är web- och apputvecklare med över 8 års erfarenhet av React/React Native och TypeScript. Han är designentusiast, talare och maintainer i flera open source-projekt.&lt;/p&gt;
+&lt;p&gt;⚡️ &lt;strong&gt;19:25 – Mingel&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;🚶‍♂️ &lt;strong&gt;21:00 – Dörrarna stänger&lt;/strong&gt;&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Gemini Conductor - kontextdriven AI-utveckling</title>
+    <link href="https://www.magello.se/insikter/event/gemini-conductor-kontextdriven-ai-utveckling/"/>
+    <updated>2026-02-15T00:00:00Z</updated>
+    <id>https://www.magello.se/insikter/event/gemini-conductor-kontextdriven-ai-utveckling/</id>
+    <content type="html">&lt;h1&gt;Gemini Conductor - kontextdriven AI-utveckling&lt;/h1&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=WckV4Sts7r4&quot;&gt;YouTube video player&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Daniel Petterson är senior utvecklare hos Magello och sitter i dag hos &lt;a href=&quot;https://www.pricer.com/&quot;&gt;Pricer&lt;/a&gt;. Pricer ligger i framkant inom AI-driven utveckling och har nu ställt om så att alla utvecklingsteam arbetar agentdrivet och med &lt;a href=&quot;https://github.com/gemini-cli-extensions/conductor&quot;&gt;Gemini Conductor&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Är du intresserad av AI och hur ditt företag kan nyttja kraften? Läs mer på &lt;a href=&quot;https://www.magello.se/expertis/ai-automation/&quot;&gt;https://magello.se/expertis/ai-automation/&lt;/a&gt; eller kontakta &lt;a href=&quot;mailto:patric.jansson@magello.se&quot;&gt;patric.jansson@magello.se&lt;/a&gt;&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Inngest - Automatisera arbetsflöden med AI, Andreas Bergström</title>
+    <link href="https://www.magello.se/insikter/event/inngest-automatisera-arbetsfloeden-med-ai-andreas-bergstroem/"/>
+    <updated>2026-02-15T00:00:00Z</updated>
+    <id>https://www.magello.se/insikter/event/inngest-automatisera-arbetsfloeden-med-ai-andreas-bergstroem/</id>
+    <content type="html">&lt;h1&gt;Inngest - Automatisera arbetsflöden med AI, Andreas Bergström&lt;/h1&gt;
+&lt;h2&gt;Inngest - Automatisera arbetsflöden med AI&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=onz-V7p8FH4&quot;&gt;Ingest - Automatisera arbetsflöden med AI, Andreas Bergström Magello&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Hur hanterar du komplexa, asynkrona arbetsflöden i moderna AI-system utan att tappa koll?&lt;/p&gt;
+&lt;p&gt;I den här dragningen går Andreas Bergström, AI Engineer på Magello, igenom hur Inngest förenklar pipeline-arkitektur med event-driven flow, inbyggd felhantering och steg-för-steg-exekvering.&lt;/p&gt;
+&lt;p&gt;Med erfarenhet från bland annat H&amp;amp;M Group, där han byggde agentiska AI-system och vektorsökningspipelines i produktion delar Andreas med sig av praktiska insikter om hur Inngest passar in i moderna data- och AI-flöden.&lt;/p&gt;
+&lt;p&gt;I videon går vi igenom Inngest utifrån ett Magello-projekt:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Vad Inngest är och varför det är relevant för AI-pipelines&lt;/li&gt;
+&lt;li&gt;Hur du strukturerar workflows med tydlig observabilitet&lt;/li&gt;
+&lt;li&gt;Fallgropar och lärdomar från verkliga implementationer&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Inngest och Andreas passar dig som jobbar med AI-utveckling, backend eller data engineering och vill ha bättre kontroll över dina asynkrona flöden.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Meetup med Grafana, Kafka &amp; Kong</title>
+    <link href="https://www.magello.se/insikter/event/meetup-med-grafana-kafka-kong/"/>
+    <updated>2026-02-14T00:00:00Z</updated>
+    <id>https://www.magello.se/insikter/event/meetup-med-grafana-kafka-kong/</id>
+    <content type="html">&lt;h1&gt;Meetup med Grafana, Kafka &amp;amp; Kong&lt;/h1&gt;
+&lt;h2&gt;Meetup med Grafana, Kafka &amp;amp; Kong&lt;/h2&gt;
+&lt;h2&gt;Välkommen till Magello&lt;/h2&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Dags för ännu en meetup hos Magello, den här gången tillsammans med Grafana, Kafka och Kong. Vi på Magello står som värdar och ser verkligen fram emot att fylla kontoret med teknik, samtal och nya idéer igen.&lt;/p&gt;
+&lt;p&gt;Vi gillar att öppna upp våra lokaler för meetups, hackathons och andra techträffar. Det brukar bli bra energi, mycket kunskapsutbyte och en hel del skratt på köpet. Så kom förbi, träffa likasinnade och häng med oss en kväll.&lt;/p&gt;
+&lt;h3&gt;Agenda - 12 mars!&lt;/h3&gt;
+&lt;p&gt;17:00–17:25 Drop-in, mat och dryck, mingel&lt;/p&gt;
+&lt;p&gt;17:25–17:30 Introduktion&lt;/p&gt;
+&lt;p&gt;17:30–18:00 Talk 1&lt;/p&gt;
+&lt;p&gt;18:00–18:20 Mingel&lt;/p&gt;
+&lt;p&gt;18:20–18:50 Talk 2&lt;/p&gt;
+&lt;p&gt;18:50–20:00 Mingel&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.meetup.com/grafana-friends-stockholm/events/313284159/&quot;&gt;👉 Anmäl dig här!&lt;/a&gt;&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Fredags Rust Meetup på Stockholmskontoret</title>
+    <link href="https://www.magello.se/insikter/event/fredags-rust-meetup-paa-stockholmskontoret/"/>
+    <updated>2025-11-17T00:00:00Z</updated>
+    <id>https://www.magello.se/insikter/event/fredags-rust-meetup-paa-stockholmskontoret/</id>
+    <content type="html">&lt;h1&gt;Fredags Rust Meetup på Stockholmskontoret&lt;/h1&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;I fredags kom &lt;a href=&quot;https://www.meetup.com/stockholm-rust/&quot;&gt;Stockholm Rust&lt;/a&gt; förbi Magello-kontoret på Södermalm. Femtio utvecklare hade lyckats knipa biljetter, och som det brukar vara i ideellt drivna communityn blev det mycket nätverkande, roliga diskussioner och såklart nya insikter om Rust och ekosystemet runt omkring.&lt;/p&gt;
+&lt;p&gt;Först ut var &lt;a href=&quot;https://www.linkedin.com/in/patryk-wychowaniec-24aa36340/&quot;&gt;Patryk Wychowaniec&lt;/a&gt; från Protonmail som höll en visuellt tydlig dragning om neurala nätverk och hur man med ganska enkel matematik kan skapa avancerade simuleringar.&lt;/p&gt;
+&lt;p&gt;Efter det tog &lt;a href=&quot;https://www.linkedin.com/in/aissatamaiga/&quot;&gt;Aïssata Maïga&lt;/a&gt; vid och lyfte hur man kan bygga ännu säkrare Rust generellt, men också hur kompilatorn Ferrocene resonerar kring ämnet.&lt;/p&gt;
+&lt;h2&gt;Driver du en ideellt meetup eller hackathon grupp?&lt;/h2&gt;
+&lt;p&gt;Vi på Magello försöker bidra till att Stockholms IT-community blir både starkare och lite bättre, på de sätt vi faktiskt kan. Ett av våra favorit­sätt är att sponsra lokala grupper, till exempel Stockholm Rust.&lt;/p&gt;
+&lt;p&gt;Har du en meetup-grupp som behöver en trevlig lokal, wraps och dricka? &lt;a href=&quot;https://www.linkedin.com/in/patricjansson/&quot;&gt;Hör av dig till mig Patric Jansson&lt;/a&gt;, så pratar vi!&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Rust meetup på Magello</title>
+    <link href="https://www.magello.se/insikter/event/rust-meetup-paa-magello/"/>
+    <updated>2025-06-09T00:00:00Z</updated>
+    <id>https://www.magello.se/insikter/event/rust-meetup-paa-magello/</id>
+    <content type="html">&lt;h1&gt;Rust meetup på Magello&lt;/h1&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Anmäl dig till meetup, &lt;a href=&quot;https://www.meetup.com/stockholm-rust/&quot;&gt;Stockholm Rust på Magello&lt;/a&gt;. Inspiration och trevliga människor!&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Onsdag 18 juni, Västgötagatan 2 (Södermalm)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;17:30 - 17:55: Drop-in, food/drink-grabbing and mingle&lt;br /&gt;
+17:55 - 18:00: Introductions&lt;br /&gt;
+18:00 - 18:30: How (not) to deadlock your tokio Runtime - Richard Stephens&lt;br /&gt;
+18:30 - 18:50: Mingle&lt;br /&gt;
+18:50 - 19:20: Talk TBA&lt;br /&gt;
+19:20 - 20:30: Mingle&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>EU:s nya tillgänglighetsdirektiv: vad din organisation behöver veta</title>
+    <link href="https://www.magello.se/insikter/event/eus-nya-tillgaenglighetsdirektiv-vad-din-organisation-behoever-veta/"/>
+    <updated>2025-01-27T00:00:00Z</updated>
+    <id>https://www.magello.se/insikter/event/eus-nya-tillgaenglighetsdirektiv-vad-din-organisation-behoever-veta/</id><summary>EU:s tillgänglighetsdirektiv syftar till att göra digitala tjänster och produkter mer tillgängliga för alla, inklusive personer med funktionsnedsättning. Direktivet omfattar en rad områden, från webbplatser och mobilappar till digitala tjänster som e-handel och banktjänster. Målet är att skapa en mer inkluderande digital miljö där alla kan delta på lika villkor.</summary>
+    <content type="html">&lt;h1&gt;EU:s nya tillgänglighetsdirektiv: vad din organisation behöver veta&lt;/h1&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Jessica Storm, användbarhetsexpert på Magello, delar med sig av viktig kunskap om EU:s nya tillgänglighetsdirektiv och hur det kan påverka din organisation. I detta inlägg går vi igenom de centrala kraven, vad de innebär för dig och hur du kan anpassa din verksamhet för att möta de nya reglerna.&lt;/p&gt;
+&lt;h3&gt;Vad är EU:s tillgänglighetsdirektiv?&lt;/h3&gt;
+&lt;p&gt;EU:s tillgänglighetsdirektiv syftar till att göra digitala tjänster och produkter mer tillgängliga för alla, inklusive personer med funktionsnedsättning. Direktivet omfattar en rad konsument-områden, från webbplatser och mobilappar till digitala tjänster som e-handel och banktjänster. Målet är att skapa en mer inkluderande digital miljö där alla kan delta på lika villkor.&lt;/p&gt;
+&lt;h3&gt;Viktiga krav och förändringar&lt;/h3&gt;
+&lt;p&gt;Webbplatser och applikationer måste uppfylla specifika standarder för tillgänglighet, såsom &lt;a href=&quot;https://www.w3.org/WAI/standards-guidelines/wcag/&quot;&gt;WCAG (Web Content Accessibility Guidelines)&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Det kan t.ex. handla om att informationsbärande grafiska element behöver ha tillräcklig kontrast, att innehållet ska kunna läsas av med hjälp av skärmläsare, att alla bilder måste ha tydliga alternativa texter.&lt;/p&gt;
+&lt;h3&gt;Hur förbereder du din organisation?&lt;/h3&gt;
+&lt;p&gt;Några praktiska råd om hur du kan säkerställa att din organisation är redo för de nya kraven:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Utbilda ditt team&lt;/strong&gt;: Se till att alla involverade har kunskap om tillgänglighetsstandarder. Det gäller designers, utvecklare och även redaktörer.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Genomför tillgänglighetsgranskningar&lt;/strong&gt;: Analysera dina digitala plattformar för att identifiera och åtgärda brister. Verktyg som &lt;a href=&quot;https://wave.webaim.org/&quot;&gt;Wave&lt;/a&gt; är en bra start för att identifiera tillgänglighetsproblem på webbplatser. Se dock till att komplettera med manuellt utförda tillgänglighetsgranskningar.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Involvera användare om möjligt&lt;/strong&gt;: Testa dina lösningar med personer som har olika funktionsvariationer för att säkerställa att de är användbara för alla.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Varför är tillgänglighet viktigt?&lt;/h3&gt;
+&lt;p&gt;Att följa EU:s tillgänglighetsdirektiv är inte bara en fråga om att uppfylla lagkrav – det är också en möjlighet att skapa bättre digitala upplevelser för alla människor. Genom att göra din verksamhet mer tillgänglig kan du öka kundnöjdheten, förbättra ditt varumärke och samtidigt bidra till ett mer inkluderande samhälle.&lt;/p&gt;
+&lt;h3&gt;Lär dig mer om tillgänglighetskraven&lt;/h3&gt;
+&lt;p&gt;Vill du veta mer om hur du kan implementera tillgänglighetskraven i din organisation? Kontakta oss på Magello för professionell rådgivning och support.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=L2XLCtRUfyM&quot;&gt;Nya tillgänglighetsdirektivet - Jessica Storm, UX-designer&lt;/a&gt;&lt;/p&gt;
+&lt;h2&gt;Hämta vår guide!&lt;/h2&gt;
+&lt;p&gt;Fyll i dina uppgifter så skickar vi guiden via e-post till dig.&lt;/p&gt;
+&lt;p&gt;Jag har tagit del av privacy policyn och samtycker till behandling av mina personuppgifter. *&lt;/p&gt;
+&lt;h3&gt;13 saker du måste veta om EU:s nya tillgänglighetsdirektiv&lt;/h3&gt;
+&lt;p&gt;Den här checklistan hjälper dig att förstå de viktigaste delarna av EU:s nya tillgänglighetsdirektiv och hur din organisation kan anpassa sig för att uppfylla kraven.&lt;/p&gt;
+&lt;h4&gt;Följ oss i våra sociala medier!&lt;/h4&gt;
+</content>
+  </entry>
+  <entry>
+    <title>BookLab – Diskussioner, lärdomar och surdegsbröd</title>
+    <link href="https://www.magello.se/insikter/event/booklab-diskussioner-laerdomar-och-surdegsbroed/"/>
+    <updated>2024-06-10T00:00:00Z</updated>
+    <id>https://www.magello.se/insikter/event/booklab-diskussioner-laerdomar-och-surdegsbroed/</id><summary>Jimmie driver BookLab på Magello, en bokklubb där tech och samhälle diskuteras. Alla är välkomna, med eller utan lästa böcker. Kom med dina perspektiv och nyfikenhet!</summary>
+    <content type="html">&lt;h1&gt;BookLab – Diskussioner, lärdomar och surdegsbröd&lt;/h1&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Magello Book Labs grundare, Jimmie Jonasson&lt;/p&gt;
+&lt;p&gt;Få personer är som Jimmie. Med sin bakgrund i teatern driver han på för att utveckla samhället till ett bättre och mer förstående ställe. Diskussion, kultur och perspektiv är tre viktiga beståndsdelar för att nå dit, är något som du förstår när du lyssnat på hans talk.&lt;/p&gt;
+&lt;p&gt;Jimmie driver sedan ett par år bookLab på Magello, en bokklubb där alla är välkomna att delta. Böckerna som läses fokuserar mest på hur tech påverkar samhället, men du behöver inte läsa boken för att vara med, utan det viktigaste är att du kommer med dina perspektiv och gärna en nyfikenhet på hur tech påverkar samhället.&lt;/p&gt;
+&lt;p&gt;bookLab samlar människor från IT-Stockholm, men även från andra brancher som t ex psykologer och designers och hela tiden tillkommer det nya som bidrar till ännu fler perspektiv.&lt;/p&gt;
+&lt;p&gt;Sommarens litteratur är skriven av AI och är en vidareutveckling av karaktärer från fyra svenska klassiker.&lt;/p&gt;
+&lt;p&gt;Vill du vara med? Kontakta &lt;a href=&quot;mailto:Jimmie.Jonasson@magello.se&quot;&gt;Jimmie.Jonasson@magello.se&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=HlshOc_ZITc&quot;&gt;#31 BookLab - Att mötas i läsande och livslångt lärande ☕ Torsdagsfika med Jimmie Jonasson&lt;/a&gt;&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Erfarenheter från LIA hos Magello med CarePlatform</title>
+    <link href="https://www.magello.se/insikter/event/erfarenheter-fraan-lia-hos-magello-med-careplatform/"/>
+    <updated>2024-06-10T00:00:00Z</updated>
+    <id>https://www.magello.se/insikter/event/erfarenheter-fraan-lia-hos-magello-med-careplatform/</id><summary>Under våren har vi haft glädjen att ha två studenter från Nackademin som har genomfört sin slutpraktik hos oss inom programmet Javautveckling.</summary>
+    <content type="html">&lt;h1&gt;Erfarenheter från LIA hos Magello med CarePlatform&lt;/h1&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Under våren har vi haft glädjen att ha två studenter från &lt;a href=&quot;https://nackademin.se/&quot;&gt;Nackademin&lt;/a&gt; som har genomfört sin slutpraktik hos oss inom programmet &lt;a href=&quot;https://nackademin.se/utbildningar/javautvecklare/&quot;&gt;Javautveckling&lt;/a&gt;.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.linkedin.com/in/robin-broberg/&quot;&gt;Robin&lt;/a&gt; och &lt;a href=&quot;https://www.linkedin.com/in/lukas-chyle/&quot;&gt;Lukas&lt;/a&gt; är två talangfulla studenter som fokuserat på att förbättra administrationsgränssnittet i vår kund &lt;a href=&quot;http://careplatform.se/&quot;&gt;CarePlatform&lt;/a&gt;:s tjänst.&lt;/p&gt;
+&lt;p&gt;Under sin tid hos oss har de arbetat intensivt med att optimera och utveckla nya funktioner för att förbättra användarupplevelsen och effektiviteten i CarePlatforms administrationsverktyg. Genom sitt arbete har de inte bara bidragit med värdefullt tekniskt kunnande, utan också visat prov på stark problemlösningsförmåga och kreativitet.&lt;/p&gt;
+&lt;p&gt;I den video som vi nu publicerar, berättar studenterna om sina erfarenheter och lärdomar. De delar med sig av hur de arbetat med utveckling, de tekniska utmaningar de stött på och hur de löst dessa. De beskriver också sin resa från teori till praktik, och hur det har varit att arbeta i en verklig arbetsmiljö.&lt;/p&gt;
+&lt;p&gt;Deras berättelser ger en inblick i hur praktiken har förberett dem för framtida yrkesliv, genom att de fått möjlighet att tillämpa sina kunskaper i skarpa projekt och samverka med erfarna kollegor.&lt;/p&gt;
+&lt;p&gt;Vi är stolta över att ha kunnat erbjuda en utvecklande och lärorik praktikperiod och ser fram emot att följa deras fortsatta karriär.&lt;/p&gt;
+&lt;p&gt;Vi vill tacka dessa studenter för deras fantastiska insatser och önskar dem all lycka i deras framtida yrkesliv!&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=3fOCKB21NEg&quot;&gt;#30 Nackademin LIA med CarePlatform ☕ Torsdagsfika med Robin Broberg och Lukas Chyle&lt;/a&gt;&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Kaos eller ordnat kaos, det är frågan</title>
+    <link href="https://www.magello.se/insikter/event/kaos-eller-ordnat-kaos-det-aer-fraagan/"/>
+    <updated>2024-05-23T00:00:00Z</updated>
+    <id>https://www.magello.se/insikter/event/kaos-eller-ordnat-kaos-det-aer-fraagan/</id><summary>Petter utforskar hur vi hanterar kaos och slump i vårt digitala samhälle. Från kryptering till musikblandning – upptäck hur slumpen påverkar vår värld.</summary>
+    <content type="html">&lt;h1&gt;Kaos eller ordnat kaos, det är frågan&lt;/h1&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Petter om kaos och hur dåliga vi människor är på att hantera det.&lt;/p&gt;
+&lt;p&gt;Människor har bevisligen svårt med slump, vilket kanske inte är så konstigt med tanke på att ingen riktigt vet vad slump är. Oavsett detta är slump en mycket viktig beståndsdel för att få vårt digitaliserade samhälle att fungera. Slump används i allt från kryptering till att blanda din musik. Petter, som är en van talare, tar dig med på en rolig resa in i kaoset och skapar lite ordning.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=K18Lcawlh7c&quot;&gt;#29 Order Chaos ☕Torsdagsfika med Petter&lt;/a&gt;&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Introduktion till raytracing, och lite ljusteori</title>
+    <link href="https://www.magello.se/insikter/event/introduktion-till-raytracing-och-lite-ljusteori/"/>
+    <updated>2024-05-09T00:00:00Z</updated>
+    <id>https://www.magello.se/insikter/event/introduktion-till-raytracing-och-lite-ljusteori/</id><summary>Daniel går igenom grunderna i raytracing och ljusteori. Lär dig hur ljusstrålar simuleras för att skapa realistiska bilder och animationer – kanske lär du dig Rust också!</summary>
+    <content type="html">&lt;h1&gt;Introduktion till raytracing, och lite ljusteori&lt;/h1&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Rust och Javautvecklaren Daniel Pettersson delar med sig av sina kunskaper inom raytracing under Magellos Torsdagsfika.&lt;/p&gt;
+&lt;p&gt;Raytracing är tekniken bakom en virtuell värld av ljus och skuggor. Genom att simulera hur ljusstrålar interagerar med olika ytor och material, kan vi skapa realistiska miljöer och objekt.&lt;/p&gt;
+&lt;p&gt;Genom att efterlikna ljusets fysik med imponerande detaljrikedom, kan raytracing skapa bilder och animationer som nästan är omöjliga att särskilja från verkliga fotografier.&lt;/p&gt;
+&lt;p&gt;Daniel går igenom grunderna bakom raytracing. Vem vet kanske du likt honom, lär dig programmera Rust på köpet 🙂.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=qFDcFxukdY8&quot;&gt;#28 Vad är raytracing? ☕Torsdagsfika med Daniel Pettersson&lt;/a&gt;&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Magello Tech Ladies bjuder in! Välkomna ♥️</title>
+    <link href="https://www.magello.se/insikter/event/magello-tech-ladies-bjuder-in-vaelkomna/"/>
+    <updated>2023-02-02T00:00:00Z</updated>
+    <id>https://www.magello.se/insikter/event/magello-tech-ladies-bjuder-in-vaelkomna/</id><summary>Magello Tech Ladies bjuder in till ett forum för att dela erfarenheter och drömmar om livet inom IT. Onsdag 8 mars, med bubbel och öppet för alla. Välkomna!</summary>
+    <content type="html">&lt;h1&gt;Magello Tech Ladies bjuder in! Välkomna ♥️&lt;/h1&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;h3&gt;Hur stärker vi IT-branschen utifrån ett kvinnligt perspektiv?&lt;/h3&gt;
+&lt;p&gt;Det är så fantastiskt kul med problemlösning, logik, kodande och verkligen tillfredställande när man ser andra använda den digitala tjänsten man varit med om att skapa. Så tycker vi i alla fall och vill gärna dela med oss av våra erfarenheter, spaningar och drömmar om livet inom IT-världen för att vi ska bli fler kvinnor i branschen. Kanske vill du berätta om dina tankar? Fråga frågor? Bolla idéer? Magello Tech Ladies bjuder in till just ett sådant forum onsdagen den 8 mars. Bubbel serveras garanterat.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Perspektivet är utifrån kvinnor inom tech, men alla är såklart välkomna!&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Anmäl dig genom formuläret nedan och om &lt;a href=&quot;mailto:louise.englund@magello.se&quot;&gt;du har frågor&lt;/a&gt; eller får förhinder uppskattar vi om du kontaktar &lt;a href=&quot;https://www.linkedin.com/in/louise-englund-73354b/&quot;&gt;Louise&lt;/a&gt;.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Pris: Gratis&lt;br /&gt;
+Begränsat antal: 50 personer, först till kvarn!&lt;br /&gt;
+Plats: Magello, Klarabergsviadukten 90C, 5 tr&lt;br /&gt;
+Datum: 8 mars, 17.00 – 20.00&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Hoppas vi syns 🙂&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>En agilists erkännande</title>
+    <link href="https://www.magello.se/insikter/event/en-agilists-erkaennande/"/>
+    <updated>2023-01-23T00:00:00Z</updated>
+    <id>https://www.magello.se/insikter/event/en-agilists-erkaennande/</id><summary>Tobias, en ledande gestalt inom den svenska agila rörelsen, reflekterar över de utmaningar vi möter när vi levererar enligt agila metoder. Upptäck hans insikter och hur vi kan återvända till kärnan av agila principer.</summary>
+    <content type="html">&lt;h1&gt;En agilists erkännande&lt;/h1&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;I dag jobbar alla agilt. Men vi måste nog erkänna att vi alla hamnat lite snett. Vi levererar inte alltid det vi säger att vi ska, även om vi har alla ceremonier och metoder på plats. Tobias som är en av förgrundsfigurerna i den svenska agila rörelsen försöker hitta tillbaka till kärnan av det som vi ville åstadkomma.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=I8X7SHzTDAs&quot;&gt;#4 En agilists erkännande ☕ Torsdagsfika med Torbjörn Gyllebring&lt;/a&gt;&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Vad är egentligen ett bra ledarskap?</title>
+    <link href="https://www.magello.se/insikter/event/vad-aer-egentligen-ett-bra-ledarskap/"/>
+    <updated>2023-01-03T00:00:00Z</updated>
+    <id>https://www.magello.se/insikter/event/vad-aer-egentligen-ett-bra-ledarskap/</id><summary>Angela Svegby från Magello summerar sina erfarenheter av ledarskap i 9 punkter. Lär dig vad som kännetecknar ett bra ledarskap från både ledarens och medarbetarens perspektiv.</summary>
+    <content type="html">&lt;h1&gt;Vad är egentligen ett bra ledarskap?&lt;/h1&gt;
+&lt;p&gt;&lt;/p&gt;
+&lt;p&gt;Magellos konsultchef Angela Svegby summerar sina erfarenheter av ledarskap i 9 punkter. Erfarenheter som hon lärt sig som ledare, men även som medarbetare.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=OmNHrXMNMFw&quot;&gt;#5 Vad är egentligen ett bra ledarskap? ☕ Torsdagsfika med Angela Svegby&lt;/a&gt;&lt;/p&gt;
+</content>
+  </entry>
+</feed>

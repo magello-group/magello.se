@@ -1,0 +1,39 @@
+---
+layout: layouts/base.njk
+typProfil: mg-type-editorial
+---
+{#- Case (§24): sidtitel, bild, ingress, faktaruta (kund, lansering, teknik), löptext #}
+{% include "partials/sidtitel.njk" %}
+{%- if image %}
+<div class="mg-img-block"><div class="mg-img-block__frame">
+  <img class="mg-img-block__bg" src="{{ image | bild }}" alt="{{ bildAlt or category or '' }}" sizes="(min-width: 1280px) 1200px, 100vw">
+</div></div>
+{%- endif %}
+{%- set fakta %}
+<aside class="mg-article-sidebar">
+  <div class="mg-sidebar__block">
+    <p class="mg-sidebar__label">Om projektet</p>
+    <div class="mg-sidebar__facts-row">
+      {%- if category %}<div class="mg-sidebar__fact"><span class="mg-sidebar__num">{{ category }}</span><span class="mg-sidebar__desc">Kund</span></div>{% endif %}
+      {%- if date_text %}<div class="mg-sidebar__fact"><span class="mg-sidebar__num">{{ page.date | ar }}</span><span class="mg-sidebar__desc">Lansering</span></div>{% endif %}
+    </div>
+  </div>
+  {%- if tags and tags.length %}
+  <div class="mg-sidebar__block">
+    <p class="mg-sidebar__label">Teknik och roller</p>
+    <p>{{ tags | join(" · ") }}</p>
+  </div>
+  {%- endif %}
+</aside>
+{%- endset %}
+<section class="mg-section mg-article-layout"><div class="mg-wrap">
+  <div class="mg-prose prose {{ proseClass }}">{{ content | utanH1 | efterForstaStycket(fakta) | safe }}</div>
+</div></section>
+{% include "partials/block.njk" %}
+{%- set fler = collections.case | utom(page.url) %}
+<section class="mg-section--rose" aria-labelledby="more-cases"><div class="mg-wrap">
+  <div class="mg-section-head"><p class="mg-label">Case</p><h2 id="more-cases">Fler case</h2></div>
+  <div class="mg-case-tiles mk-tiles">
+    {%- for item in fler | head(3) %}{% include "partials/case-kort.njk" %}{% endfor %}
+  </div>
+</div></section>

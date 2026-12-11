@@ -1,0 +1,6 @@
+# Har du hittat en säkerhetsbrist hos Magello? Kontakta oss, så tar vi hand om det.
+# Found a security issue at Magello? Please contact us.
+Contact: mailto:louise.englund@magello.se
+Expires: 2027-12-11T00:00:00.000Z
+Preferred-Languages: sv, en
+Canonical: https://www.magello.se/.well-known/security.txt

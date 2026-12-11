@@ -1,0 +1,25 @@
+---
+permalink: /insikter/event/feed.xml
+eleventyExcludeFromCollections: true
+layout: false
+---
+{%- set abs = siteUrl + "/insikter/event/" -%}
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="sv">
+  <title>Magello – event</title>
+  <link href="{{ siteUrl }}/insikter/event/feed.xml" rel="self"/>
+  <link href="{{ abs }}"/>
+  <updated>{{ collections.event | getNewestCollectionItemDate | dateToRfc3339 }}</updated>
+  <id>{{ abs }}</id>
+  {%- for post in collections.event %}
+  {%- set url = siteUrl + post.url %}
+  <entry>
+    <title>{{ post.data.title }}</title>
+    <link href="{{ url }}"/>
+    <updated>{{ post.date | dateToRfc3339 }}</updated>
+    <id>{{ url }}</id>
+    {%- if post.data.description %}<summary>{{ post.data.description }}</summary>{% endif %}
+    <content type="html">{{ post.content | utanBilder | htmlToAbsoluteUrls(url) }}</content>
+  </entry>
+  {%- endfor %}
+</feed>

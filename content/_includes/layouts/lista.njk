@@ -1,0 +1,17 @@
+---
+layout: layouts/base.njk
+---
+{#- Listsida som ingångssida (§25). Frontmatter "lista": nyheter, event, case eller insikter. Senaste först. #}
+{% include "partials/ingangssida.njk" %}
+<section class="mg-section"><div class="mg-wrap">
+  {%- if lista == "case" %}
+  <div class="mg-case-tiles mk-tiles">
+    {%- for item in collections.case %}{% include "partials/case-kort.njk" %}{% endfor %}
+  </div>
+  {%- else %}
+  <div class="mk-news">
+    {%- for item in collections[lista] %}{% include "partials/kort.njk" %}{% endfor %}
+  </div>
+  {%- endif %}
+</div></section>
+{% include "partials/block.njk" %}

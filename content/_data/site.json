@@ -1,0 +1,29 @@
+{
+  "name": "Magello",
+  "url": "https://www.magello.se",
+  "language": "sv",
+  "description": "Vi är bäst på att lösa ditt egentliga problem genom Teknisk förändring, Integrationer, AI, Cloud & hållbara Digitala tjänster.",
+  "htmlClass": "roboto_df779bc8-module__r3LbHW__variable roboto_condensed_a7055d3e-module__kaokRa__variable",
+  "delningsbild": "bilder/Kontor_29_746684a018.jpeg",
+  "temafarg": "#ec008c",
+  "organisation": {
+    "grundad": "1996",
+    "epost": "info@magello.se",
+    "telefon": "+46 8 633 13 00",
+    "gatuadress": "Västgötagatan 2",
+    "postnummer": "118 27",
+    "ort": "Stockholm",
+    "land": "SE",
+    "profiler": [
+      "https://www.linkedin.com/company/magellogroup/",
+      "https://www.instagram.com/magellogroup/",
+      "https://www.youtube.com/@magello-group",
+      "https://github.com/magello-group"
+    ]
+  },
+  "sakerhetskontakt": "louise.englund@magello.se",
+  "sparning": {
+    "_om": "Statistik som bara laddas när besökaren godkänt cookies. Lämna tomt för att stänga av. Upsales spårningsskript klistras in i content/_includes/sparning/upsales.html.",
+    "googleAnalytics": ""
+  }
+}

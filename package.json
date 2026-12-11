@@ -1,0 +1,19 @@
+{
+  "name": "magello.se",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rm -rf docs && eleventy && touch docs/.nojekyll",
+    "build:test": "rm -rf _test && MILJO=test OUTPUT=_test SITE_URL=${SITE_URL:-https://magello-group.github.io/magello.se} eleventy",
+    "start": "eleventy --serve --port 8080",
+    "deploy": "npm run build && bash tools/deploy-s3.sh",
+    "sync-designsystem": "node tools/sync-designsystem.mjs"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy-img": "^7.1.1",
+    "@11ty/eleventy-plugin-rss": "^3.1.0",
+    "html-minifier-terser": "^7.2.0",
+    "markdown-it": "^15.0.3"
+  }
+}

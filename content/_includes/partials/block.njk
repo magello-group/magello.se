@@ -1,0 +1,4 @@
+{#- Renderar sidans block (frontmatter "block") med riktlinjernas komponenter. Se README. #}
+{%- for b in block | blockMedTon %}
+{%- include "block/" + b.typ + ".njk" ignore missing %}
+{%- endfor %}

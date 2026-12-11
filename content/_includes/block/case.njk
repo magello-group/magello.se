@@ -1,0 +1,10 @@
+{#- Case som nämns på sidan, som case-tiles. "case" är en lista med URL:er. #}
+{%- import "block/_makron.njk" as m %}
+{%- set lista = collections.case | sidorMedUrl(b.case) %}
+{%- if lista.length %}
+{{ m.start(b) }}
+<div class="mg-case-tiles mk-tiles">
+  {%- for item in lista %}{% include "partials/case-kort.njk" %}{% endfor %}
+</div>
+{{ m.slut() }}
+{%- endif %}

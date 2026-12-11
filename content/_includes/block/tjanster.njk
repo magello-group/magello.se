@@ -1,0 +1,16 @@
+{#- Erbjudandekort med ikon (§21, §36.6) #}
+{%- import "block/_makron.njk" as m %}
+{{ m.start(b) }}
+<div class="mg-offer-grid">
+  {%- for k in b.kort %}
+  <div class="mg-offer-card">
+    {%- if k.ikon %}<div class="mg-offer-card__icon"><img src="/assets/graphics/{{ k.ikon }}" alt="" width="40" height="40"></div>{% endif %}
+    <div class="mg-offer-card__body">
+      <h3 class="mg-offer-card__title">{{ k.rubrik }}</h3>
+      <div class="mg-offer-card__desc">{{ k.text | md | safe }}</div>
+      {%- if k.lank %}<a class="mg-offer-card__link" href="{{ k.lank }}">{{ k.lanktext or "Läs mer" }} →</a>{% endif %}
+    </div>
+  </div>
+  {%- endfor %}
+</div>
+{{ m.slut() }}

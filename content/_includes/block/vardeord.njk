@@ -1,0 +1,14 @@
+{#- Värdekort med värdeordsikoner (§20, §21) #}
+{%- import "block/_makron.njk" as m %}
+{{ m.start(b) }}
+{%- if b.text %}<div class="mg-prose">{{ b.text | md | safe }}</div>{% endif %}
+<div class="mg-values">
+  {%- for k in b.ord %}
+  <div class="mg-value-card">
+    <span class="mg-value-card__icon"><img src="/assets/graphics/värdeord/{{ k.ikon }}" alt="" width="40" height="40"></span>
+    <span class="mg-value-card__word">{{ k.ord }}</span>
+    {%- if k.text %}<p>{{ k.text }}</p>{% endif %}
+  </div>
+  {%- endfor %}
+</div>
+{{ m.slut() }}

@@ -1,0 +1,39 @@
+{
+  "featured": { "title": "Lediga jobb", "url": "https://magello.careers.haileyhr.app" },
+  "main": [
+    {
+      "title": "Vår expertis", "url": "/expertis/",
+      "children": [
+        { "title": "AI & Automation", "url": "/expertis/ai-automation/",
+          "children": [
+            { "title": "Företagshjärnan", "url": "/expertis/ai-automation/foretagshjarnan/" }
+          ]
+        },
+        { "title": "Cloud", "url": "/expertis/cloud/" },
+        { "title": "Digitala tjänster", "url": "/expertis/digitala-tjaenster/" },
+        { "title": "Integration", "url": "/expertis/integration/" },
+        { "title": "Teknisk förändring", "url": "/expertis/teknisk-foeraendring/" },
+        { "title": "Arkitektur", "url": "/expertis/arkitektur/" }
+      ]
+    },
+    {
+      "title": "Underkonsult", "url": "/gaa-med-i-magellos-partnernaetverk/",
+      "children": [
+        { "title": "E-post utskick", "url": "/gaa-med-i-magellos-partnernaetverk/" },
+        { "title": "Våra ramavtal", "url": "/ramavtal/" }
+      ]
+    },
+    {
+      "title": "Om oss", "url": "/om-oss/",
+      "children": [
+        { "title": "Om oss", "url": "/om-oss/" },
+        { "title": "Våra ramavtal", "url": "/ramavtal/" },
+        { "title": "Gå med i Magellos partnernätverk", "url": "/gaa-med-i-magellos-partnernaetverk/" },
+        { "title": "Event & insikter", "url": "/insikter/" },
+        { "title": "Hur vi bedriver utvecklingsprojekt", "url": "/hur-vi-bedriver-utvecklingsprojekt/" },
+        { "title": "Investor relations", "url": "/investor-relations/" }
+      ]
+    },
+    { "title": "Kontakta oss", "url": "/kontakta-oss/" }
+  ]
+}

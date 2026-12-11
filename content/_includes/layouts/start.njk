@@ -1,0 +1,14 @@
+---
+layout: layouts/base.njk
+typProfil: mg-type-showcase
+---
+{{ content | safe }}
+<section class="mg-section mk-band"><div class="mg-wrap">
+  <div class="mk-head-row">
+    <div class="mg-section-head"><p class="mg-label">Insikter</p><h2>Senaste nytt</h2></div>
+    <a class="mk-more" href="/insikter/nyheter/">Alla nyheter →</a>
+  </div>
+  <div class="mk-news">
+    {%- for item in collections.nyheter | head(6) %}{% include "partials/kort.njk" %}{% endfor %}
+  </div>
+</div></section>

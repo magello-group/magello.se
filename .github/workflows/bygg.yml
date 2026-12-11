@@ -1,0 +1,65 @@
+# Bygger den färdiga sajten (docs/) från markdown-filerna i content/.
+#
+# Körs när någon ändrar innehåll, mallar eller byggverktyg på main, även när
+# ändringen görs direkt på github.com. Om docs/ blir annorlunda committas den
+# nya versionen tillbaka till main. Ingen behöver alltså Node.js på sin dator.
+#
+# Åtgärder (uses:) är låsta till exakta commits, med versionen som kommentar.
+#
+# Det går också att köra bygget för hand: Actions → "Bygg webbplatsen" → Run workflow.
+name: Bygg webbplatsen
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/**"
+      - "eleventy.config.js"
+      - "tools/**"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/bygg.yml"
+  workflow_dispatch:
+
+# Två byggen samtidigt skulle kunna försöka committa docs/ om varandra.
+concurrency:
+  group: bygg-webbplatsen
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  bygg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Installera byggverktyg
+        run: npm ci
+
+      - name: Bygg docs/
+        run: npm run build
+
+      - name: Committa docs/ om den har ändrats
+        run: |
+          git add -A docs
+          if git diff --cached --quiet; then
+            echo "docs/ är redan uppdaterad."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Bygg docs/ från ${GITHUB_SHA::7}"
+          # Om någon hunnit pusha under bygget: lägg vår commit ovanpå och försök igen.
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase -X theirs origin main
+          done
+          exit 1

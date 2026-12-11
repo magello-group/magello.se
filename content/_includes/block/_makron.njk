@@ -1,0 +1,12 @@
+{%- macro start(b, extraKlass="") -%}
+<section class="{{ 'mg-section--rose' if b.rosa else 'mg-section' }} {{ extraKlass }}"{% if b.id %} id="{{ b.id }}"{% endif %}><div class="mg-wrap">
+{%- if b.rubrik or b.label %}
+<div class="mg-section-head">
+  {%- if b.label %}<p class="mg-label">{{ b.label }}</p>{% endif %}
+  {%- if b.rubrik %}<h2>{{ b.rubrik }}</h2>{% endif %}
+  {%- if b.intro %}{{ b.intro | md | safe }}{% endif %}
+</div>
+{%- elif b.intro %}<div class="mg-prose">{{ b.intro | md | safe }}</div>
+{%- endif %}
+{%- endmacro %}
+{%- macro slut() %}</div></section>{% endmacro %}

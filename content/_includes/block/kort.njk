@@ -1,0 +1,17 @@
+{#- Textkort (§21). Kort med bild blir bildkort. #}
+{%- import "block/_makron.njk" as m %}
+{{ m.start(b) }}
+<div class="mg-card-grid{% if b.kort.length == 3 %} mg-card-grid--three{% endif %}">
+  {%- for k in b.kort %}
+  <article class="mg-card {{ 'mg-card--image' if k.bild else 'mg-card--text' }}">
+    {%- if k.bild %}<img class="mg-card__img" src="{{ k.bild | bild }}" alt="{{ k.alt or '' }}" sizes="(min-width: 1280px) 400px, 100vw">{% endif %}
+    {%- if k.bild %}<div class="mg-card__body">{% endif %}
+    {%- if k.logo %}<img class="mk-card-logo" src="{{ k.logo | bild }}" alt="" sizes="200px" eleventy:widths="200,400">{% endif %}
+    {%- if k.etikett %}<span class="mg-card__kicker">{{ k.etikett }}</span>{% endif %}
+    <h3>{% if k.lank %}<a href="{{ k.lank }}">{{ k.rubrik }}</a>{% else %}{{ k.rubrik }}{% endif %}</h3>
+    {%- if k.text %}{{ k.text | md | safe }}{% endif %}
+    {%- if k.bild %}</div>{% endif %}
+  </article>
+  {%- endfor %}
+</div>
+{{ m.slut() }}

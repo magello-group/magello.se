@@ -1,0 +1,73 @@
+{#- Header, sidospår och mobilmeny enligt Magellos riktlinjer (avsnitt 12–15).
+    Alla tre byggs från _data/navigation.json. Beteendet sköts av assets/magello.js. #}
+{%- set chevron %}<svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>{% endset %}
+{#- Tredje menynivån: barn till ett undermenyval, alltid synliga och indragna (navigation.json: children i children) #}
+{%- macro niva3(c, klass) %}{% if c.children %}<ul class="{{ klass }}">{% for d in c.children %}<li><a href="{{ d.url }}"{% if page.url == d.url %} class="is-active" aria-current="page"{% endif %}>{{ d.title }}</a></li>{% endfor %}</ul>{% endif %}{% endmacro %}
+{%- macro aktiv(item) %}{% if page.url == item.url or (item.url != "/" and page.url.startsWith(item.url)) %} class="is-active" aria-current="{{ 'page' if page.url == item.url else 'true' }}"{% endif %}{% endmacro %}
+{%- set startsida = page.url == "/" %}
+<header class="mg-page-header{% if not startsida %} mg-page-header--rotate{% endif %}">
+  <div class="mg-header-shape"></div>
+  <nav class="mg-nav" aria-label="Huvudmeny"><div class="mg-nav__inner">
+    <a class="mg-nav__logo" aria-label="Magello, till startsidan" href="/"><img src="/assets/logos/logo-inline.svg" alt="Magello" width="148" height="38"></a>
+    <ul class="mg-nav__links">
+      {%- for item in navigation.main %}
+      {%- if item.children %}
+      <li class="mg-nav__has-sub">
+        <a href="{{ item.url }}"{{ aktiv(item) }}>{{ item.title }}</a>
+        <button type="button" class="mg-nav__chevron-btn" aria-expanded="false" aria-label="Expandera {{ item.title }}">{{ chevron | safe }}</button>
+        <ul class="mg-nav__sub">
+          {%- for c in item.children %}<li><a href="{{ c.url }}"{{ aktiv(c) if page.url == c.url }}>{{ c.title }}</a>{{ niva3(c, "mk-nav-sub3") }}</li>{% endfor %}
+        </ul>
+      </li>
+      {%- else %}
+      <li><a href="{{ item.url }}"{{ aktiv(item) }}>{{ item.title }}</a></li>
+      {%- endif %}
+      {%- endfor %}
+    </ul>
+    <a class="mg-nav__featured" href="{{ navigation.featured.url }}">{{ navigation.featured.title }}</a>
+    <button type="button" class="mg-nav__burger" aria-label="Öppna meny" aria-expanded="false" aria-controls="mobile-menu"><svg width="24" height="18" viewBox="0 0 24 18" fill="none" aria-hidden="true"><rect width="24" height="2" rx="1" fill="currentColor"/><rect y="8" width="24" height="2" rx="1" fill="currentColor"/><rect y="16" width="24" height="2" rx="1" fill="currentColor"/></svg></button>
+  </div></nav>
+</header>
+
+{%- if not startsida %}
+<div class="mg-side-nav" aria-label="Sidonavigering">
+  <a class="mg-side-nav__logo" href="/" aria-label="Magello"><img src="/assets/logos/icon-logotype.svg" alt="Magello" width="70" height="70"></a>
+  <ul class="mg-side-nav__links">
+    {%- for item in navigation.main %}
+    {%- if item.children %}
+    <li class="mg-side-has-sub">
+      <div class="mg-side-parent"><a href="{{ item.url }}"{{ aktiv(item) }}>{{ item.title }}</a><button type="button" class="mg-side-toggle" aria-expanded="false" aria-label="Visa undermeny för {{ item.title }}">{{ chevron | safe }}</button></div>
+      <ul class="mg-side-sub">
+        {%- for c in item.children %}<li><a href="{{ c.url }}"{{ aktiv(c) if page.url == c.url }}>{{ c.title }}</a>{{ niva3(c, "mk-side-sub3") }}</li>{% endfor %}
+      </ul>
+    </li>
+    {%- else %}
+    <li><a href="{{ item.url }}"{{ aktiv(item) }}>{{ item.title }}</a></li>
+    {%- endif %}
+    {%- endfor %}
+  </ul>
+  <a class="mg-side-nav__featured" href="{{ navigation.featured.url }}">{{ navigation.featured.title }}</a>
+</div>
+{%- endif %}
+
+<div class="mg-mobile-menu" id="mobile-menu" aria-hidden="true" aria-label="Mobilnavigering">
+  <div class="mg-mobile-menu__head">
+    <a class="mg-nav__logo" aria-label="Magello, till startsidan" href="/"><img src="/assets/logos/logo-inline.svg" alt="Magello" width="125" height="32"></a>
+    <button type="button" class="mg-mobile-menu__close" aria-label="Stäng meny"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 5L19 19M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  </div>
+  <ul class="mg-mobile-menu__links">
+    {%- for item in navigation.main %}
+    {%- if item.children %}
+    <li class="mg-mob-has-sub">
+      <div class="mg-mob-parent"><a href="{{ item.url }}"{{ aktiv(item) }}>{{ item.title }}</a><button type="button" class="mg-mob-toggle" aria-expanded="false" aria-label="Visa undermeny för {{ item.title }}">{{ chevron | safe }}</button></div>
+      <ul class="mg-mob-sub">
+        {%- for c in item.children %}<li><a href="{{ c.url }}"{{ aktiv(c) if page.url == c.url }}>{{ c.title }}</a>{{ niva3(c, "mk-mob-sub3") }}</li>{% endfor %}
+      </ul>
+    </li>
+    {%- else %}
+    <li><a href="{{ item.url }}"{{ aktiv(item) }}>{{ item.title }}</a></li>
+    {%- endif %}
+    {%- endfor %}
+  </ul>
+  <a class="mg-mobile-menu__featured" href="{{ navigation.featured.url }}">{{ navigation.featured.title }}</a>
+</div>

@@ -1,0 +1,11 @@
+{#- Processteg (§22). Sista steget är alltid magenta. #}
+{%- import "block/_makron.njk" as m %}
+{%- set farger = ["blue", "orange", "green", "yellow", "red"] %}
+{{ m.start(b) }}
+<div class="mg-steps">
+  {%- for s in b.steg %}
+  <div class="mg-step mg-step--{{ 'magenta' if loop.last else farger[loop.index0 % 5] }}"><span class="mg-step__num">Steg {{ loop.index }}</span>{{ s }}</div>
+  {%- endfor %}
+</div>
+{%- if b.text %}<div class="mg-prose mk-after-steps">{{ b.text | md | safe }}</div>{% endif %}
+{{ m.slut() }}

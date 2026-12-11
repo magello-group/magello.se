@@ -1,0 +1,6 @@
+<nav class="mg-breadcrumb" aria-label="Brödsmula">
+  {%- for c in page.url | brodsmulor(collections.all) %}
+  {% if not loop.first %}<span class="mg-breadcrumb__sep" aria-hidden="true">/</span>{% endif %}<a href="{{ c.url }}">{{ c.title }}</a>
+  {%- endfor %}
+  <span class="mg-breadcrumb__sep" aria-hidden="true">/</span><span aria-current="page">{{ crumb or (title if type in ["nyhet", "event", "case"] else (category or title)) }}</span>
+</nav>

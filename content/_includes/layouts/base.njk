@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="sv" class="{{ site.htmlClass }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if metaTitle %}{{ metaTitle }}{% elif page.url == "/" %}Magello | Fungerande Samhälle - Fungerande Mjukvara{% elif type in ["nyhet", "event", "case"] %}{{ title }} | Magello{% else %}{{ category or title }} | Magello{% endif %}</title>
+  {%- set desc = description or (content | utdrag) or site.description %}
+  <meta name="description" content="{{ desc }}">
+  {%- set artikel = type in ["nyhet", "event", "case"] %}
+  {%- set adress = siteUrl + page.url %}
+  {%- if miljo == "test" %}
+  <meta name="robots" content="noindex, nofollow">
+  {%- endif %}
+  {%- if robots %}
+  <meta name="robots" content="{{ robots }}">
+  {%- else %}
+  <link rel="canonical" href="{{ adress }}">
+  {%- endif %}
+  <meta property="og:type" content="{{ 'article' if artikel else 'website' }}">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:url" content="{{ adress }}">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ desc }}">
+  {%- set og = (image or site.delningsbild) | delningsbild %}{% if og %}
+  <meta property="og:image" content="{{ og }}">
+  <meta name="twitter:card" content="summary_large_image">{% endif %}
+  {%- if artikel and page.date %}
+  <meta property="article:published_time" content="{{ page.date | isoDatum }}">{% endif %}
+  <meta name="theme-color" content="{{ site.temafarg }}">
+  <link rel="icon" href="/assets/icon.png" sizes="96x96" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="icon" href="/assets/logos/icon-logotype.svg" type="image/svg+xml">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+  {% include "partials/strukturerad-data.njk" %}
+  {%- if animera %}
+  {#- Animeringar bara när JavaScript och IntersectionObserver finns och besökaren inte valt minskad rörelse #}
+  <script>if("IntersectionObserver"in window&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("mk-js")</script>
+  {%- endif %}
+  <link rel="stylesheet" href="/assets/css/typsnitt.css">
+  <link rel="stylesheet" href="/assets/css/magello.css">
+  <link rel="stylesheet" href="/assets/css/komponenter.css">
+  <link rel="stylesheet" href="/assets/css/tillagg.css">
+  <link rel="alternate" type="application/atom+xml" title="Magello – nyheter" href="/insikter/nyheter/feed.xml">
+  <link rel="alternate" type="application/atom+xml" title="Magello – event" href="/insikter/event/feed.xml">
+  {#- Egen stil per sida: css (en eller flera filer) och/eller style (inline-CSS) i frontmatter #}
+  {%- for href in css | asList %}
+  <link rel="stylesheet" href="{{ href }}">
+  {%- endfor %}
+  {%- if style %}
+  <style>{{ style | safe }}</style>
+  {%- endif %}
+</head>
+<body class="flex min-h-screen flex-col {{ typProfil }} {{ bodyClass }}{{ " mk-animera" if animera }}">
+{%- if miljo == "test" %}
+<p class="mk-testmiljo" role="note">Testmiljö</p>
+{%- endif %}
+{% include "partials/header.njk" %}
+<main id="main-content" class="flex-1">
+{{ content | safe }}
+</main>
+{% include "partials/footer.njk" %}
+{% include "partials/samtycke.njk" %}
+<script src="/assets/magello.js" defer></script>
+{%- if animera %}
+<script src="/assets/js/animering.js" defer></script>
+{%- endif %}
+{%- for src in js | asList %}
+<script src="{{ src }}" defer></script>
+{%- endfor %}
+</body>
+</html>

@@ -1,0 +1,20 @@
+{#- Ingångssida, §25: expertisområden och landningssidor. Sidans markdown blir ingressen. #}
+<div class="mg-ingang-hero"><div class="mg-ingang-col">
+  {% include "partials/brodsmula.njk" %}
+  {%- if kicker or category %}<p class="mg-kicker">{{ kicker or category }}</p>{% endif %}
+  <h1 class="mg-ingang-title">{{ title }}</h1>
+  {%- if underrubrik %}<p class="mg-ingang-sub">{{ underrubrik }}</p>{% endif %}
+  {%- if knappar %}
+  <div class="mg-ingang-actions">
+    {%- for k in knappar %}<a class="mg-btn mg-btn--{{ 'primary' if loop.first else 'secondary' }}" href="{{ k.lank }}">{{ k.text }}</a>{% endfor %}
+  </div>
+  {%- endif %}
+  {%- set intro = content | utanH1 | trim %}
+  {%- if intro %}<div class="mg-ingang-intro">{{ intro | safe }}</div>{% endif %}
+</div></div>
+{%- if image and not utanBild %}
+<div class="mg-img-block"><div class="mg-img-block__frame">
+  <img class="mg-img-block__bg" src="{{ image | bild }}" alt="{{ bildAlt or '' }}" sizes="(min-width: 1280px) 1200px, 100vw">
+  {%- if bildtext %}<div class="mg-img-block__plate">{{ bildtext | md | safe }}</div>{% endif %}
+</div></div>
+{%- endif %}

@@ -1,0 +1,10 @@
+# Magello.se. Alla sökmotorer och AI-tjänster får läsa sajten,
+# så att Magello syns i sökresultat och i svar från AI-assistenter.
+# Vill ni stänga ute en viss tjänst, lägg till t.ex.:
+#   User-agent: GPTBot
+#   Disallow: /
+User-agent: *
+Allow: /
+Disallow: /presentationer/
+
+Sitemap: https://www.magello.se/sitemap.xml

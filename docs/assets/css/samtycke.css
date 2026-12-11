@@ -1,0 +1,23 @@
+/* Cookie-banner (partials/samtycke.njk, js/samtycke.js).
+   Fristående: används även i presentationer som inte laddar Magellos designsystem,
+   därför egna värden i stället för --mg-variabler. Båda valen är lika framträdande. */
+.mk-samtycke { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 2147483000;
+  box-sizing: border-box; max-width: 640px; margin-left: auto; padding: 24px;
+  background: #fff; color: #231f20; border-top: 4px solid #ec008c;
+  box-shadow: 0 8px 32px rgba(0,0,0,.18); text-align: left;
+  font: 400 16px/1.5 Roboto, system-ui, -apple-system, "Segoe UI", sans-serif; }
+.mk-samtycke[hidden] { display: none; }
+.mk-samtycke * { box-sizing: border-box; }
+.mk-samtycke__rubrik { margin: 0 0 8px; color: inherit; font: 700 20px/1.2 "Roboto Condensed", "Arial Narrow", Arial, sans-serif; letter-spacing: 0; text-transform: none; }
+.mk-samtycke__text { margin: 0 0 16px; color: inherit; font: inherit; }
+.mk-samtycke__text a { color: inherit; text-decoration: underline; }
+.mk-samtycke__val { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; }
+.mk-samtycke__knapp { appearance: none; margin: 0; padding: 12px 24px; border: 0; border-radius: 0; cursor: pointer;
+  background: #ec008c; color: #fff; font: 700 16px/1.2 "Roboto Condensed", "Arial Narrow", Arial, sans-serif; }
+.mk-samtycke__knapp:hover { background: #ad0068; }
+.mk-samtycke__knapp:focus-visible { outline: 3px solid #231f20; outline-offset: 2px; }
+@media (max-width: 520px) {
+  .mk-samtycke { left: 0; right: 0; bottom: 0; padding: 16px; }
+  .mk-samtycke__knapp { flex: 1 1 100%; }
+}
+@media print { .mk-samtycke { display: none !important; } }

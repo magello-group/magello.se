@@ -1,0 +1,142 @@
+/* ==========================================================================
+   Tillägg till Magellos stilmall (magello.css är sajtens kompilerade CSS).
+   Här rättas det som avviker från Magellos webbriktlinjer
+   (design-guidelines/docs/design-guidelines-web.md). Paragrafhänvisningar inom [].
+   ========================================================================== */
+
+/* Dropdown: positioneras av magello.js (position: fixed), synlighet bara via .is-open [§14] */
+.mg-nav__links .mg-nav__sub { position: fixed; top: 0; left: 0; visibility: hidden; }
+.mg-nav__links .mg-nav__has-sub.is-open .mg-nav__sub { visibility: visible; }
+.mg-nav__has-sub > a.is-active,
+.mg-nav__links > li > a.is-active { color: var(--mg-magenta); font-weight: 500; }
+
+/* Foton i gråskala, även på startsidan och i artikeltext [regel 4, §19] */
+.mg-type-showcase :is(.mg-case-tile__img img, .mk-news__card img) { filter: grayscale(1) contrast(1.05); }
+.prose img:not([src$=".svg"]):not(li img) {
+  filter: grayscale(1) contrast(1.05);
+  clip-path: polygon(0% 0%, 97% 2%, 100% 98%, 2% 100%);
+}
+
+/* Bilder i markdown-text ska aldrig bli bredare än textytan */
+.prose img { max-width: 100%; height: auto; }
+/* Ikoner i listor (t.ex. tjänsteblocken på Om oss) behåller färg och hålls små [§20] */
+.prose li img { max-width: 160px; margin: 0 0 var(--mg-space-3); }
+
+/* Tidslinjen: hårfin rosagrå linje, ingen gradient [§28] */
+.mg-timeline::before { background: var(--mg-rose-200); }
+
+/* Kontaktkort: rosagrå bakgrund och rund gråskalebild [§30] */
+.mg-contact-card { background: var(--mg-rose-100); }
+.mg-contact-card__photo { clip-path: none; border-radius: 50%; filter: grayscale(1) contrast(1.05); }
+
+/* Inga skuggor utanför dropdown-lagret [D-7] */
+:is(.mk-people, .mk-contact__aside) { filter: none; }
+
+/* Sajtspecifika hjälpklasser för block (mk- = sajtens egna, som i magello.css) */
+.mk-after-steps { margin-top: var(--mg-space-6); }
+.mk-more-row { margin-top: var(--mg-space-6); }
+.mk-embed { display: block; width: 100%; border: 0; }
+.mk-video { aspect-ratio: 16 / 9; max-width: var(--mg-text-w); }
+.mk-video iframe { width: 100%; height: 100%; border: 0; }
+.mg-card--text h3 a, .mg-card--image h3 a { color: inherit; text-decoration: none; }
+.mg-card--text h3 a:hover, .mg-card--image h3 a:hover { color: var(--mg-magenta); }
+.mg-offer-card__desc > p { margin: 0; }
+.mg-section-head > p { color: var(--mg-text-2); margin-top: var(--mg-space-4); max-width: 60ch; }
+/* Kundlogotyper (ramavtal) visas i färg och i naturlig storlek */
+.mk-page-logo { display: block; max-height: 64px; width: auto; margin-bottom: var(--mg-space-5); }
+.mk-card-logo { display: block; max-height: 48px; max-width: 180px; width: auto; height: auto; margin-bottom: var(--mg-space-4); }
+/* Kontaktkort behöver plats för bild + text sida vid sida [§30] */
+.mk-contact-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); gap: var(--mg-space-5); }
+.mg-contact-card__links a { overflow-wrap: anywhere; }
+
+/* Tredje menynivån (navigation.json: children i children). Alltid synlig, indragen under sitt val */
+.mk-nav-sub3, .mk-side-sub3, .mk-mob-sub3 { list-style: none; margin: 0; padding: 0; }
+.mg-nav__sub .mk-nav-sub3 a { padding: 6px 20px 10px 36px; font-size: .8rem; color: var(--mg-text-2); }
+.mg-nav__sub .mk-nav-sub3 a:hover, .mg-nav__sub .mk-nav-sub3 a.is-active { color: var(--mg-magenta); }
+.mg-side-sub .mk-side-sub3 a { padding-right: 12px; font-size: .72rem; }
+.mg-mob-sub .mk-mob-sub3 a { padding-left: calc(var(--mg-space-6) + 34px); font-size: .85rem; }
+.mg-side-has-sub:hover .mg-side-sub, .mg-side-sub.is-open { max-height: 480px; }
+.mg-mob-sub.is-open { max-height: 480px; }
+
+/* ── Diagram från presentationerna (block silos, fraga, lager) ─────────────── */
+.mk-c-blue { --c: var(--mg-blue); --t: #fff; }
+.mk-c-orange { --c: var(--mg-orange); --t: var(--mg-black); }
+.mk-c-yellow { --c: var(--mg-yellow); --t: var(--mg-black); }
+.mk-c-green { --c: var(--mg-green); --t: #fff; }
+.mk-c-red { --c: var(--mg-red); --t: #fff; }
+.mk-c-magenta { --c: var(--mg-magenta); --t: #fff; }
+
+.mk-silos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: var(--mg-space-4); }
+.mk-silo { padding: var(--mg-space-5); background: var(--mg-rose-100); min-height: 160px;
+  clip-path: polygon(0% 0%, 100% 2%, 98% 98%, 95% 100%, 2% 99%, 0% 3%); }
+.mk-silo b { display: block; font: 700 1.15rem/1.2 var(--mg-font-head); margin-bottom: var(--mg-space-2); }
+.mk-silo span { font: 400 .9375rem/1.4 var(--mg-font-head); color: var(--mg-text-2); }
+
+.mk-ask { display: grid; gap: var(--mg-space-4); }
+.mk-ask__q { display: grid; grid-template-columns: auto 1fr; gap: var(--mg-space-5); align-items: center;
+  padding: var(--mg-space-5) var(--mg-space-6); background: var(--mg-rose-100);
+  clip-path: polygon(0% 0%, 100% 2%, 99% 98%, 97% 100%, 1% 99%, 0% 3%); }
+.mk-ask__q b { font: 700 .75rem/1 var(--mg-font-head); letter-spacing: .12em; text-transform: uppercase; color: var(--mg-magenta); }
+.mk-ask__q p { margin: 0; font: 500 clamp(1.1rem, .9rem + .8vw, 1.5rem)/1.35 var(--mg-font-head); color: var(--mg-black); }
+.mk-ask__label { margin: 0; font: 700 .875rem/1.3 var(--mg-font-head); color: var(--mg-text-2); }
+.mk-ask__src { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--mg-space-2);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr)); }
+.mk-ask__src li, .mk-ask__out > * { display: flex; align-items: center; padding: var(--mg-space-3) var(--mg-space-4);
+  font: 700 .9375rem/1.2 var(--mg-font-head); clip-path: polygon(0% 6%, 97% 0%, 100% 92%, 3% 100%); }
+.mk-ask__src li { min-height: 64px; justify-content: center; text-align: center; background: var(--c); color: var(--t); }
+.mk-ask__out { display: grid; gap: var(--mg-space-2); grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr)); }
+.mk-ask__out b { background: var(--mg-magenta); color: #fff; font-size: 1.1rem; }
+.mk-ask__out span { background: var(--mg-rose-50); }
+
+.mk-layers { display: flex; flex-direction: column-reverse; gap: var(--mg-space-3); }
+.mk-layer { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: var(--mg-space-6); align-items: center;
+  padding: var(--mg-space-5) var(--mg-space-6); clip-path: polygon(0% 0%, 100% 2%, 99% 98%, 97% 100%, 1% 99%, 0% 3%); }
+.mk-layer--1 { background: var(--mg-rose-200); }
+.mk-layer--2 { background: var(--mg-rose-100); }
+.mk-layer--3 { background: var(--mg-rose-50); }
+.mk-layer h3 { margin: 0; font: 700 1.25rem/1.15 var(--mg-font-head); }
+.mk-layer h3 small { display: block; margin-top: var(--mg-space-2); font: 400 .9375rem/1.35 var(--mg-font-head); color: var(--mg-text-2); }
+.mk-layer__tiles { display: grid; gap: var(--mg-space-2); grid-template-columns: repeat(auto-fit, minmax(min(100%, 120px), 1fr)); }
+.mk-layer__tiles span { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 56px;
+  padding: var(--mg-space-2) var(--mg-space-3); background: var(--mg-white); font: 700 .875rem/1.2 var(--mg-font-head);
+  clip-path: polygon(0% 6%, 97% 0%, 100% 92%, 3% 100%); }
+@media (max-width: 767px) {
+  .mk-ask__q, .mk-layer { grid-template-columns: 1fr; gap: var(--mg-space-3); }
+}
+
+/* ── Animeringar för sidor med "animera: true" (se assets/js/animering.js) ── */
+/* Kurvor och tider som i presentationerna: glid upp 0,7 s, syskon 120 ms efter varandra. */
+.mk-js .mk-animera main :is(.mg-section-head, .mg-offer-card, .mg-card, .mg-contact-card, .mg-step, .mk-silo,
+  .mk-ask__q, .mk-ask__label, .mk-ask__src, .mk-ask__out, .mk-layer, .mg-case-tile):not(.is-in) {
+  opacity: 0; transform: translateY(40px); }
+.mk-js .mk-animera main .is-in:not(.is-done) {
+  transition: opacity .6s cubic-bezier(0, 0, .2, 1) calc(var(--mk-i, 0) * 120ms),
+              transform .7s cubic-bezier(0, 0, .2, 1) calc(var(--mk-i, 0) * 120ms); }
+/* Fråga-blocket: källorna är rosa och lyser upp i sin färg en i taget, som när plattformen hämtar. */
+.mk-js .mk-animera .mk-ask__src li { background: var(--mg-rose-200); color: var(--mg-text-2); }
+.mk-js .mk-animera .mk-ask.is-live .mk-ask__src li { animation: mk-ask-hit 6s infinite; animation-delay: calc(var(--n, 0) * .6s); }
+.mk-ask__src li:nth-child(2) { --n: 1; }
+.mk-ask__src li:nth-child(3) { --n: 2; }
+.mk-ask__src li:nth-child(4) { --n: 3; }
+.mk-ask__src li:nth-child(5) { --n: 4; }
+.mk-ask__src li:nth-child(6) { --n: 5; }
+.mk-ask__src li:nth-child(7) { --n: 6; }
+.mk-ask__src li:nth-child(8) { --n: 7; }
+@keyframes mk-ask-hit {
+  0%, 100% { background: var(--mg-rose-200); color: var(--mg-text-2); }
+  6%, 30% { background: var(--c); color: var(--t); }
+  40% { background: var(--mg-rose-200); color: var(--mg-text-2); }
+}
+@media print {
+  .mk-js .mk-animera main * { opacity: 1 !important; transform: none !important; animation: none !important; }
+  .mk-js .mk-animera .mk-ask__src li { background: var(--c); color: var(--t); }
+}
+
+/* Märkning av testmiljön (MILJO=test), så att ingen tar den för den riktiga sajten */
+.mk-testmiljo { position: fixed; left: 0; bottom: 0; z-index: 200; margin: 0; padding: 6px 14px;
+  background: var(--mg-black); color: #fff; font: 700 .75rem/1 var(--mg-font-head); letter-spacing: .12em;
+  text-transform: uppercase; pointer-events: none; }
+@media print { .mk-testmiljo { display: none; } }
+
+.mk-legal button.mk-lanknapp { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; }
+.mk-legal [hidden] { display: none; }

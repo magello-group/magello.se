@@ -1,0 +1,24 @@
+{#- Cookie-banner och statistik (Google Analytics, Upsales). Visas bara när någon spårning är
+    inställd. I testmiljön visas bannern men ingen spårning laddas, så att statistiken inte
+    blandas med testklick. Utan JavaScript visas ingen banner och ingen spårning laddas. -#}
+{%- set upsales %}{% include "sparning/upsales.html" %}{% endset %}
+{%- set upsales = upsales | trim %}
+{%- set ga = site.sparning.googleAnalytics if site.sparning else "" %}
+{%- if ga or upsales %}
+<link rel="stylesheet" href="/assets/css/samtycke.css">
+<section class="mk-samtycke" id="samtycke" aria-labelledby="samtycke-rubrik" hidden
+  data-ga="{{ ga if miljo != 'test' }}" data-policy-version="1">
+  <div class="mk-samtycke__inre">
+    <h2 class="mk-samtycke__rubrik" id="samtycke-rubrik">Får vi använda cookies för statistik?</h2>
+    <p class="mk-samtycke__text">Vi vill mäta hur webbplatsen används med Google Analytics och Upsales, så att vi kan göra den bättre. Det sker bara om du godkänner. Du kan ändra dig när som helst. <a href="/cookiepolicy/">Läs vår cookiepolicy</a></p>
+    <div class="mk-samtycke__val">
+      <button type="button" class="mk-samtycke__knapp" data-samtycke-val="ja">Godkänn statistik</button>
+      <button type="button" class="mk-samtycke__knapp" data-samtycke-val="nej">Endast nödvändiga</button>
+    </div>
+  </div>
+</section>
+{%- if miljo != "test" %}
+{{ upsales | vantaPaSamtycke | safe }}
+{%- endif %}
+<script src="/assets/js/samtycke.js" defer></script>
+{%- endif %}
